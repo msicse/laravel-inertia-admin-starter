@@ -1,0 +1,151 @@
+{
+  "name": "laravel-react-starter-template",
+  "version": "1.0.0",
+  "description": "Modern Laravel + React + TypeScript starter template with comprehensive base components",
+  "keywords": [
+    "laravel",
+    "react",
+    "typescript",
+    "inertia",
+    "tailwind",
+    "starter-template",
+    "crud",
+    "dashboard",
+    "base-components"
+  ],
+  "author": "Laravel Starter Template",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0",
+    "php": ">=8.2.0"
+  },
+  "template": {
+    "framework": "Laravel 12",
+    "frontend": "React 18 + TypeScript",
+    "ui": "Radix UI + shadcn/ui + Tailwind CSS v4",
+    "features": [
+      "Complete Authentication System",
+      "Role-based Permission Management",
+      "Base Components Library",
+      "CRUD Page Templates",
+      "Dashboard Templates",
+      "Settings Page Templates",
+      "Advanced Form System",
+      "Server-side Data Tables",
+      "Notification System",
+      "Data Export (Excel/PDF)",
+      "Responsive Design",
+      "Dark Mode Support",
+      "Accessibility (WCAG 2.1)",
+      "Testing Suite (Pest + Vitest)",
+      "Docker Support",
+      "TypeScript Support"
+    ],
+    "structure": {
+      "backend": {
+        "framework": "Laravel 12",
+        "authentication": "Laravel Sanctum",
+        "permissions": "Spatie Laravel Permission",
+        "export": "Laravel Excel + DomPDF",
+        "testing": "Pest PHP",
+        "api": "RESTful with proper validation"
+      },
+      "frontend": {
+        "framework": "React 18",
+        "language": "TypeScript",
+        "router": "Inertia.js",
+        "ui": "Radix UI + shadcn/ui",
+        "styling": "Tailwind CSS v4",
+        "icons": "Lucide React",
+        "charts": "Recharts",
+        "testing": "Vitest + Testing Library"
+      },
+      "baseComponents": {
+        "pageTemplates": [
+          "BaseCrudPage",
+          "BaseDashboard",
+          "BaseSettingsPage",
+          "PageHeader"
+        ],
+        "forms": [
+          "BaseForm",
+          "FormField",
+          "FormSelect",
+          "FormTextarea",
+          "FormCheckbox",
+          "MultiSelect"
+        ],
+        "data": [
+          "ServerSideDataTable",
+          "ExportButton"
+        ],
+        "notifications": [
+          "NotificationProvider",
+          "AlertBanner",
+          "LoadingState",
+          "EmptyState",
+          "ErrorState"
+        ]
+      }
+    },
+    "quickStart": {
+      "installation": [
+        "git clone [repository]",
+        "composer install",
+        "npm install",
+        "cp .env.example .env",
+        "php artisan key:generate",
+        "php artisan migrate",
+        "php artisan db:seed"
+      ],
+      "development": [
+        "php artisan serve",
+        "npm run dev"
+      ],
+      "firstCrudPage": {
+        "step1": "Create Laravel resource controller",
+        "step2": "Create Inertia page with BaseCrudPage component",
+        "step3": "Define columns and forms",
+        "step4": "Add routes"
+      }
+    },
+    "customization": {
+      "theming": "CSS variables + Tailwind config",
+      "components": "Extend base components or create new ones",
+      "layouts": "Custom layout templates",
+      "validation": "Custom validation rules",
+      "permissions": "Role-based access control"
+    },
+    "deployment": {
+      "production": [
+        "npm run build",
+        "php artisan config:cache",
+        "php artisan route:cache",
+        "php artisan view:cache"
+      ],
+      "docker": "Dockerfile and docker-compose included",
+      "platforms": ["DigitalOcean", "AWS", "Vercel", "Netlify"]
+    }
+  },
+  "baseComponents": {
+    "philosophy": "Composition over configuration",
+    "principles": [
+      "Inertia-first design",
+      "Full TypeScript support",
+      "WCAG 2.1 accessibility",
+      "Mobile-first responsive",
+      "Extensive customization",
+      "Consistent design language"
+    ],
+    "usage": {
+      "import": "import { BaseCrudPage } from '@/base-components'",
+      "example": "See README.md for comprehensive examples"
+    }
+  },
+  "community": {
+    "documentation": "Comprehensive docs with examples",
+    "contributing": "Open to contributions and feature requests",
+    "support": "GitHub issues and discussions",
+    "license": "MIT - free for commercial use"
+  }
+}
